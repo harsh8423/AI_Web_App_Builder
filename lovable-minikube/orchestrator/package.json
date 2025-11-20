@@ -1,0 +1,25 @@
+{
+  "name": "orchestrator",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-s3": "^3.490.0",
+    "@aws-sdk/lib-storage": "^3.490.0",
+    "@kubernetes/client-node": "^0.20.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "dockerode": "^4.0.0",
+    "get-port": "^7.0.0",
+    "express": "^4.19.2",
+    "ws": "^8.18.0",
+    "chokidar": "^3.6.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.3.1"
+  }
+}
+
